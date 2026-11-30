@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>Employee Details</h1>
+    <p>Name: {{ employee.first_name }} {{ employee.last_name }}</p>
+    <p>Position: {{ employee.position }}</p>
+    <p>Email: {{ employee.email }}</p>
+    <p>Salary: {{ employee.salary }}</p>
+    <a href="/edit_employee/{{ employee.id }}/">Edit Employee</a>
+    <a href="/delete_employee/{{ employee.id }}/">Delete Employee</a>
+    <a href="/all_employees/">Back to All Employees</a>
+{% endblock content %}
